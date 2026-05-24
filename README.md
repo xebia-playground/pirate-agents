@@ -21,9 +21,13 @@ dotnet run
 ```
 
 The app will ask for:
-- Timer duration in seconds (must be a whole number greater than 0)
+- Timer duration in seconds (must be a whole number between 1 and 86400)
 - Optional completion message (defaults to `Time's up!`)
 
 ### Test
 
-No automated tests are included for this minimal version.
+From the repository root:
+
+```bash
+dotnet test src/TimerApp/TimerApp.slnx
+```
